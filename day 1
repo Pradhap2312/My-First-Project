@@ -1,0 +1,12 @@
+print("Welcome to My First Project!")
+
+name = input("Enter your name: ")
+department = input("Enter your department: ")
+college = input("Enter your college name: ")
+
+print("\n Student Details")
+print("Name:", name)
+print("Department:", department)
+print("College:", college)
+
+print("\n completed successfully!")
